@@ -1,0 +1,9 @@
+# Ignore training logs and checkpoints
+lightning_logs/
+image_log/
+checkpoints/
+__pycache__/
+ldm/__pycache__/
+cldm/__pycache__/
+models/clip-vit-large-patch14
+models/control_sd15_normal.pth
